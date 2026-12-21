@@ -1,0 +1,154 @@
+{
+ "wheat": {
+  "tsplit": {
+   "n_train": 1515,
+   "n_val": 303,
+   "n_test": 182,
+   "test_im": 9,
+   "pct_photo": 20.87912087912088,
+   "pct_day": 68.13186813186813,
+   "test_counts": [
+    120,
+    8,
+    13,
+    8,
+    9,
+    14,
+    1,
+    9
+   ]
+  },
+  "csplit": {
+   "n_train": 1429,
+   "n_val": 285,
+   "n_test": 286,
+   "test_im": 14,
+   "pct_photo": 0.0,
+   "pct_day": 0.0,
+   "test_counts": [
+    172,
+    20,
+    21,
+    16,
+    18,
+    21,
+    4,
+    14
+   ]
+  }
+ },
+ "maize": {
+  "tsplit": {
+   "n_train": 423,
+   "n_val": 85,
+   "n_test": 62,
+   "test_im": 7,
+   "pct_photo": 12.903225806451612,
+   "pct_day": 48.38709677419355,
+   "test_counts": [
+    34,
+    5,
+    4,
+    4,
+    3,
+    4,
+    1,
+    7
+   ]
+  },
+  "csplit": {
+   "n_train": 406,
+   "n_val": 82,
+   "n_test": 82,
+   "test_im": 12,
+   "pct_photo": 0.0,
+   "pct_day": 0.0,
+   "test_counts": [
+    44,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    12
+   ]
+  }
+ },
+ "sorghum": {
+  "tsplit": {
+   "n_train": 2296,
+   "n_val": 459,
+   "n_test": 327,
+   "test_im": 12,
+   "pct_photo": 50.764525993883794,
+   "pct_day": 81.65137614678899,
+   "test_counts": [
+    198,
+    10,
+    29,
+    34,
+    25,
+    19,
+    0,
+    12
+   ]
+  },
+  "csplit": {
+   "n_train": 2200,
+   "n_val": 441,
+   "n_test": 441,
+   "test_im": 14,
+   "pct_photo": 0.0,
+   "pct_day": 0.0,
+   "test_counts": [
+    264,
+    16,
+    36,
+    41,
+    36,
+    33,
+    1,
+    14
+   ]
+  }
+ },
+ "rice": {
+  "tsplit": {
+   "n_train": 693,
+   "n_val": 139,
+   "n_test": 96,
+   "test_im": 5,
+   "pct_photo": 10.416666666666668,
+   "pct_day": 41.66666666666667,
+   "test_counts": [
+    62,
+    3,
+    5,
+    4,
+    5,
+    8,
+    4,
+    5
+   ]
+  },
+  "csplit": {
+   "n_train": 661,
+   "n_val": 133,
+   "n_test": 134,
+   "test_im": 9,
+   "pct_photo": 0.0,
+   "pct_day": 0.0,
+   "test_counts": [
+    85,
+    8,
+    6,
+    6,
+    6,
+    8,
+    6,
+    9
+   ]
+  }
+ }
+}

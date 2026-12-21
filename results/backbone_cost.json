@@ -1,0 +1,42 @@
+{
+ "swin": {
+  "model": "swin_tiny_patch4_window7_224.ms_in1k",
+  "params_M": 27.519354,
+  "gmacs": 4.489798656
+ },
+ "convnext": {
+  "model": "convnext_tiny.fb_in1k",
+  "params_M": 27.820128,
+  "gmacs": 4.454763264
+ },
+ "swin_s": {
+  "model": "swin_small_patch4_window7_224.ms_in1k",
+  "params_M": 48.837258,
+  "gmacs": 8.740107264
+ },
+ "convnext_s": {
+  "model": "convnext_small.fb_in1k",
+  "params_M": 49.454688,
+  "gmacs": 8.682944256
+ },
+ "resnet50_a1": {
+  "model": "resnet50.a1_in1k",
+  "params_M": 23.508032,
+  "gmacs": 4.087136256
+ },
+ "resnet50_tv": {
+  "model": "resnet50.tv_in1k",
+  "params_M": 23.508032,
+  "gmacs": 4.087136256
+ },
+ "dinov2": {
+  "model": "vit_small_patch14_dinov2.lvd142m",
+  "params_M": 21.6288,
+  "gmacs": 5.5148544
+ },
+ "convnext+swin": {
+  "model": "convnext+swin",
+  "params_M": 55.339482000000004,
+  "gmacs": 8.94456192
+ }
+}
