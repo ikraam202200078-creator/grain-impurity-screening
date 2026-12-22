@@ -9,7 +9,7 @@ and Rice Kernels with Frozen Swin Transformer Features* (submitted to *Agronomy*
 |---|---|
 | `code/` | all scripts used for the experiments, the statistics and the figures (`code/lib/`: shared helpers) |
 | `splits/` | manifests with every split used: `split` (metadata groups), `csplit` (capture-day split of the article), `csplit_r1`, `csplit_r2` (two further capture-day splits), `tsplit` (official GrainSet-tiny split), `cday`/`photo` (capture day and photograph of each image) |
-| `results/` | summary results from which every number of the article is computed (`R2.json`, `R4.json`, `R4_extra.json`, `R4_q5.json`, audits, timing, backbone cost) |
+| `results/` | summary results from which every number of the article is computed (`R2.json`, `R4.json`, `R4_extra.json`, `R4_q5.json`, `R4_cmp.json`, audits, timing, backbone cost) |
 | `figures/` | Figures 1-11 (PNG and PDF) |
 
 The per-run files (predictions, detector scores, 384-d embeddings and training logs of every run; about 2.2 GB) are
@@ -32,7 +32,7 @@ Python 3.12 on CPU: `pip install -r requirements.txt`.
    (the resulting columns are already contained in `splits/`).
 2. Features: `extract2.py <dataset> <backbone> raw` for every dataset and backbone; `q_extract.sh` for the control images.
 3. Runs: `q_full.sh`, `q1.sh` ... `q5.sh` (sequential; each run writes `results/<run>/seed*.npz`).
-4. Numbers: `report2.py`, `holm_se.py`, `report4.py`, `report4_extra.py`, `report_q5.py`, `backbone_cost.py`, `timing.py`.
+4. Numbers: `report2.py`, `holm_se.py`, `report4.py`, `report4_extra.py`, `report_q5.py`, `ensemble_check.py`, `backbone_cost.py`, `timing.py`.
 5. Figures: `figs_static.py`, `figs4.py`, `figs_detect_all.py`, `figs_detect_v2.py`.
 6. Check: `verify_tables4.py` recomputes the manuscript values directly from the per-run files.
 
@@ -56,6 +56,7 @@ Python 3.12 on CPU: `pip install -r requirements.txt`.
 | `code/report4.py` | four-cereal numbers (results/R4.json) |
 | `code/report4_extra.py` | joint screening, leave-one-cereal-out selection, per-foreign-cereal detection (results/R4_extra.json) |
 | `code/report_q5.py` | repeated GrainSet-tiny splits and 16-epoch check (results/R4_q5.json) |
+| `code/ensemble_check.py` | eight-class accuracy and Macro-F1 of the complete subsets for the comparison with the values reported by the GrainSet authors, and a check of seed and backbone ensembles (results/R4_cmp.json; reads the per-run files on Zenodo) |
 | `code/ablation_report.py` | head ablation summary |
 | `code/backbone_cost.py` | parameters and GMACs of every backbone |
 | `code/timing.py` | CPU timing of the complete pipeline |
